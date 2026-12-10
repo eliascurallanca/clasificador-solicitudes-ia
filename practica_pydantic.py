@@ -14,3 +14,5 @@ solicitud_003 = Solicitud(categoria="consulta", urgencia="baja", telefono="95312
 
 print(solicitud_003.nombre)
 
+solicitud_004 = Solicitud.model_validate_json('{"categoria": "agendamiento","urgencia": "altisima", "nombre": "andres", "telefono": "955555555", "resumen": "agendar para proximo jueves 09am"}')
+print(solicitud_004.urgencia)
