@@ -2,3 +2,4 @@
 .venv/
 datos_privados/
 .vscode/
+__pycache__/
